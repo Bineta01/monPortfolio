@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <script src="script.js"></script>
+    <title>Portfolio</title>
+</head>
+<body>
+    <header>
+        <div>
+            SECK Bineta Sow
+            <nav>
+                <li><a href="#accueil">Accueil</a></li>  
+                <li><a href="#propos">A propos</a></li>
+                <li><a href="#projet">Projets</a></li>
+                <li><a href="#competences">Competences</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </nav>
+        </div>
+    </header>
+
+
+    <div id="accueil"><p>
+        Je suis Bineta Sow SECK, developpeuse logiciel <br>
+        Passionnee par le web. </p>
+        <button class="bouton" onclick="voirProjet()">voir mes projets</button>   
+        <img src="./dew web.jfif" alt="" width="400" height="300" >
+    </div><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+        
+
+
+
+
+    <div id="propos"><hr>
+        <h2>A Propos</h2>
+        <img src="./images.jfif" alt="" width="200" height="200">
+        <div>
+            <p>Je m'appelle Bineta Sow SECK, <br>
+            passionné par la création de site modernes et interactifs <br><br>
+            Je suis actuellement etudiante en genie logiciel <br>
+            et je cherche a ameliorer mes compétences en JavaScript, HTML et CSS. <br><br>
+            J'adore transforemer mes idees en projets concret <br>
+            et expérimenter avec les nouvelles technologies <br></p>
+            <button class="bouton"  onclick="saveCV()">Telecharger mon CV</button>
+        </div><hr>
+    </div><br><br>
+    
+
+
+    <div id="projet">
+        <h2>Mes Projets</h2>
+        <div id="project">
+            <p>
+                une page web pour vente de vetements et de voiture. <br><br><br>
+                html/css/javascript <br><br>
+                <button class="voirApp" onclick="app1()">Voir</button>
+            </p>
+        </div>
+        <div id="project">
+            <p>
+                une page web pour reservation des evenements. <br><br><br>
+                html/css/javascript <br><br>
+                <button class="voirApp"  onclick="app2()">Voir</button>
+            </p>
+        </div>
+        <div id="project">
+            <p>
+                une page web pour authentification. <br><br><br>
+                html/css/javascript <br><br>
+                <button class="voirApp"  onclick="app3()">Voir</button>
+            </p>
+        </div>
+    </div><br><br><br><br><br><br><br><br>
+    
+
+
+
+    <div id="competences">
+        <br><h2>Mes Competences</h2><br>
+
+        <div id="competence">
+            <h3>Soft Skills</h3>
+            <p>
+            <label for="" style="font-size: smaller;">Gestion de projets</label><br>
+            <progress value="90" max="100"></progress><br>
+            <label for="" style="font-size: smaller;">Resolution de probleme</label><br>
+            <progress value="75" max="100"></progress><br>
+            <label for="" style="font-size:smaller;">Adaptabilite</label><br>
+            <progress value="60" max="100"></progress>
+            </p>
+        </div>
+
+        <div id="competence">
+            <h3>Hard Skills</h3>
+            <p>
+            <label for="" style="font-size: smaller;">html</label><br>
+            <progress value="75" max="100"></progress><br>
+            <label for="" style="font-size: smaller;">css</label><br>
+            <progress value="75" max="100"></progress><br>
+            <label for="" style="font-size: smaller;">JavaScript</label><br>
+            <progress value="50" max="100"></progress><br>
+            <label for="" style="font-size: smaller;">vscode</label><br>
+            <progress value="93" max="100" ></progress>
+            </p>
+        </div>
+    </div>
+
+    <div id="contact">
+        <p> Je suis ouverte pour toute opportunite. </p>
+        <div id=""> 
+            <label for="prenom">Votre prenom</label><br>
+            <input type="text" name="prenom" id="prenom"><br>
+        </div>
+        <div>
+            <label for="name">Nom</label><br>
+            <input type="text" name="name" id="name">
+        </div>
+        <div>
+            <label for="subject">Votre sujet</label><br>
+            <input type="text" name="subject" id="subject">
+        </div>
+        <div>
+            <label for="message"></label><br>
+            <textarea name="message" id="message" 
+            placeholder="Laissez un message s'il vous plait!"
+            rows="20" cols="70"></textarea>
+        </div>
+        <input type="submit" value="Envoyer" class="sendMessage">
+    </div>
+    <footer>
+        <p>Design by SECK Bineta Sow with <b>HTML CSS JavaScript </b></p>
+    </footer>
+    
+</body>
+</html>
